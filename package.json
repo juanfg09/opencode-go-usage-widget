@@ -1,0 +1,63 @@
+{
+  "name": "opencode-usage-widget",
+  "productName": "OpenCode Go Widget",
+  "version": "1.1.0",
+  "description": "Widget de escritorio para monitorear el consumo de OpenCode Go",
+  "author": "juanfg09-Dev",
+  "license": "MIT",
+  "main": "main.js",
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/juanfg09/opencode-go-usage-widget.git"
+  },
+  "homepage": "https://github.com/juanfg09/opencode-go-usage-widget#readme",
+  "bugs": {
+    "url": "https://github.com/juanfg09/opencode-go-usage-widget/issues"
+  },
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win nsis"
+  },
+  "devDependencies": {
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0"
+  },
+  "build": {
+    "appId": "com.juanfg09.opencodegowidget",
+    "productName": "OpenCode Go Widget",
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "renderer.js",
+      "usage.js",
+      "locales.js",
+      "index.html",
+      "styles.css"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.ico"
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "runAfterFinish": true,
+      "shortcutName": "OpenCode Go Widget",
+      "artifactName": "OpenCode-Go-Widget-Setup-${version}.exe"
+    }
+  }
+}

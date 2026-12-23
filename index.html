@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+    />
+    <title>OpenCode Go</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="stage">
+      <div class="widget-title"><span class="title-text"><span id="titlePrefix">Consumo de</span> <b>OpenCode Go</b></span></div>
+      <div class="gauges">
+        <div class="meter" id="m-rolling">
+          <div class="ring-wrap">
+            <svg viewBox="0 0 100 100" class="ring">
+              <circle class="ring-track" cx="50" cy="50" r="43" />
+              <circle class="ring-fill" cx="50" cy="50" r="43" />
+            </svg>
+            <div class="ring-value"><span class="pct">â€”</span><small>%</small></div>
+            <span class="badge" aria-hidden="true">!</span>
+          </div>
+          <div class="meter-label" data-i18n="labelRolling">5 h</div>
+          <div class="meter-reset" data-reset>—</div>
+        </div>
+
+        <div class="meter" id="m-weekly">
+          <div class="ring-wrap">
+            <svg viewBox="0 0 100 100" class="ring">
+              <circle class="ring-track" cx="50" cy="50" r="43" />
+              <circle class="ring-fill" cx="50" cy="50" r="43" />
+            </svg>
+            <div class="ring-value"><span class="pct">â€”</span><small>%</small></div>
+            <span class="badge" aria-hidden="true">!</span>
+          </div>
+          <div class="meter-label" data-i18n="labelWeekly">Semana</div>
+          <div class="meter-reset" data-reset>—</div>
+        </div>
+
+        <div class="meter" id="m-monthly">
+          <div class="ring-wrap">
+            <svg viewBox="0 0 100 100" class="ring">
+              <circle class="ring-track" cx="50" cy="50" r="43" />
+              <circle class="ring-fill" cx="50" cy="50" r="43" />
+            </svg>
+            <div class="ring-value"><span class="pct">â€”</span><small>%</small></div>
+            <span class="badge" aria-hidden="true">!</span>
+          </div>
+          <div class="meter-label" data-i18n="labelMonthly">Mes</div>
+          <div class="meter-reset" data-reset>—</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="resize-handle nw" data-corner="nw"></div>
+    <div class="resize-handle ne" data-corner="ne"></div>
+    <div class="resize-handle sw" data-corner="sw"></div>
+    <div class="resize-handle se" data-corner="se"></div>
+
+    <script src="renderer.js"></script>
+  </body>
+</html>

@@ -1,0 +1,17 @@
+# Dependencias y compilados
+node_modules/
+dist/
+out/
+
+# Archivos locales / personales
+window.json
+iniciar-widget.vbs
+*.lnk
+*.log
+.env
+.env.*
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store
